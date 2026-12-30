@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://github.com/mike-fabian/ibus-table/issues\n"
 "POT-Creation-Date: 2026-11-10 09:46+0100\n"
-"PO-Revision-Date: 2026-12-03 16:34+0000\n"
+"PO-Revision-Date: 2026-12-30 12:18+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/ibus-"
 "table/app/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. Translators: This is the menu entry to select
 #. when one wants to input only Simplified Chinese.
@@ -266,7 +266,7 @@ msgid ""
 "of into the application. This enables automatic definitions of new shortcuts)"
 msgstr ""
 "Pārslēgties uz parasto apstiprināšanas režīmu (automātiskās apstiprināšanas "
-"nonāk pirmsrediģēšanā, nevis lietotnē. Tas iespējo automātisku jaunu saīsņu "
+"nonāk pirmsrediģēšanā, nevis lietotnē. Tas iespējo automātisku jaunu saīšņu "
 "definēšanu)"
 
 #: engine/table.py:909
